@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NodeCraft: Groove Jones Edition</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: {
+                bg: '#EFF6FF',
+                panel: 'rgba(255, 255, 255, 0.4)',
+                accent: '#0066FF',
+                cyan: '#06B6D4',
+                cta: '#FF4500',
+                text: '#1E293B',    
+                subtext: '#475569', 
+                border: 'rgba(255, 255, 255, 0.7)',
+              },
+              navy: {
+                base: '#0A0E1A',
+                light: '#161B2E',
+              },
+              gold: {
+                highlight: '#F0C33B',
+              },
+              cyan: {
+                tech: '#1DBBE5',
+              },
+              neon: {
+                green: '#39FF14',
+              },
+              danger: '#D23325',
+              beige: '#F5F5DC',
+            },
+            fontFamily: {
+              mono: ['"Courier New"', 'Courier', 'monospace'],
+              sans: ['system-ui', 'sans-serif'],
+              orbitron: ['"Orbitron"', 'sans-serif'],
+            },
+            animation: {
+              'pulse-fast': 'pulse 1s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'fade-in': 'fadeIn 0.5s ease-out forwards',
+              'shimmer': 'shimmer 3s infinite linear',
+              'slow-float': 'float 12s ease-in-out infinite',
+              'liquid-drift': 'drift 20s infinite ease-in-out',
+              'confetti-burst': 'confetti 3s cubic-bezier(0, .5, .5, 1) forwards',
+            },
+            keyframes: {
+              fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+              shimmer: { '0%': { transform: 'translateX(-100%)' }, '100%': { transform: 'translateX(100%)' } },
+              float: {
+                '0%, 100%': { transform: 'translate(0, 0)' },
+                '50%': { transform: 'translate(-20px, -30px)' }
+              },
+              drift: {
+                '0%, 100%': { transform: 'translate(0, 0) scale(1)' },
+                '33%': { transform: 'translate(100px, 50px) scale(1.1)' },
+                '66%': { transform: 'translate(-50px, 150px) scale(0.9)' }
+              },
+              confetti: {
+                '0%': { transform: 'translate(0, 0) rotateX(0) rotateY(0)', opacity: '1' },
+                '100%': { transform: 'translate(var(--tx), var(--ty)) rotateX(var(--rx)) rotateY(var(--ry))', opacity: '0' }
+              },
+              popIn: {
+                '0%': { transform: 'scale(0.8) translateY(40px)', opacity: '0' },
+                '100%': { transform: 'scale(1) translateY(0)', opacity: '1' }
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body { margin: 0; overflow: hidden; background-color: #EFF6FF; color: #1E293B; }
+      
+      .liquid-glass {
+        background: rgba(255, 255, 255, 0.35);
+        backdrop-filter: blur(25px) saturate(180%);
+        -webkit-backdrop-filter: blur(25px) saturate(180%);
+        border: 1px solid rgba(255, 255, 255, 0.4);
+        border-top: 3px solid rgba(255, 255, 255, 0.9);
+        box-shadow: 
+          0 10px 40px -10px rgba(0, 102, 255, 0.1),
+          inset 0 0 20px rgba(255, 255, 255, 0.2);
+        border-radius: 2.5rem;
+      }
+
+      .liquid-node-active {
+        background: rgba(255, 255, 255, 0.65);
+        backdrop-filter: blur(15px) saturate(150%);
+        border: 1px solid rgba(255, 255, 255, 0.8);
+        border-top: 3px solid rgba(255, 255, 255, 1);
+        box-shadow: 
+          0 20px 50px -15px rgba(0, 0, 0, 0.08),
+          inset 0 1px 1px rgba(255, 255, 255, 1);
+        border-radius: 2rem;
+      }
+
+      .liquid-slot-sunken {
+        background: rgba(255, 255, 255, 0.1);
+        border: 2px dashed rgba(0, 102, 255, 0.45); /* Increased contrast */
+        box-shadow: 
+          inset 0 6px 16px rgba(0, 50, 150, 0.08),
+          0 0 0 1px rgba(255, 255, 255, 0.5); /* Outer thin highlight */
+        border-radius: 2rem;
+      }
+
+      .liquid-button {
+        background: rgba(255, 255, 255, 0.85);
+        backdrop-filter: blur(10px);
+        border: 2px solid rgba(255, 255, 255, 1);
+        border-bottom: 4px solid rgba(0, 0, 0, 0.15); /* Thicker bottom shadow for tactile feel */
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08), inset 0 2px 4px rgba(255, 255, 255, 0.9);
+        transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      }
+
+      .liquid-button:hover {
+        background: rgba(255, 255, 255, 1);
+        transform: translateY(-4px) scale(1.03);
+        box-shadow: 0 16px 35px rgba(0, 102, 255, 0.2);
+        border-bottom: 5px solid rgba(0, 0, 0, 0.2);
+      }
+
+      .liquid-button:active {
+        transform: translateY(2px) scale(0.97);
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+      }
+
+      .glass-pill {
+        border-radius: 9999px;
+        padding-left: 2rem;
+        padding-right: 2rem;
+      }
+
+      .glossy-shine {
+        background: linear-gradient(135deg, rgba(255,255,255,0.7) 0%, rgba(255,255,255,0) 50%, rgba(255,255,255,0.2) 100%);
+        pointer-events: none;
+      }
+
+      .btn-cut-br {
+        clip-path: polygon(0 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%);
+      }
+
+      .lava-blob {
+        position: absolute;
+        filter: blur(80px);
+        z-index: -1;
+        border-radius: 50%;
+        mix-blend-mode: multiply;
+        opacity: 0.15;
+      }
+
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@18.3.1/",
+    "react/": "https://esm.sh/react@18.3.1/",
+    "react": "https://esm.sh/react@18.3.1",
+    "@heroicons/react/24/solid": "https://esm.sh/@heroicons/react@2.1.3/24/solid?external=react,react-dom",
+    "framer-motion": "https://esm.sh/framer-motion@11.0.8?external=react,react-dom",
+    "@heroicons/react/": "https://esm.sh/@heroicons/react@^2.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

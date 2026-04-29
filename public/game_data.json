@@ -1,0 +1,1103 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "question": "You use AI to write your entire homework essay and submit it as your own.",
+      "options": [
+        "Fine if it's correct",
+        "Only wrong if you get caught",
+        "Unethical — it replaces your own thinking",
+        "Acceptable if you're short on time"
+      ],
+      "correctIndex": 2,
+      "explanation": "Homework is designed to build your understanding and skills. Letting AI do it entirely means you miss the learning.",
+      "points": 100
+    },
+    {
+      "id": "q2",
+      "question": "You use AI to explain a math concept you don't understand, then solve the problems yourself.",
+      "options": [
+        "Cheating",
+        "Against the rules",
+        "Lazy",
+        "Responsible use of AI"
+      ],
+      "correctIndex": 3,
+      "explanation": "Using AI as a tutor to understand concepts — then doing the work yourself — is exactly what responsible AI use looks like.",
+      "points": 100
+    },
+    {
+      "id": "q3",
+      "question": "During a test, you secretly ask an AI chatbot for answers.",
+      "options": [
+        "Smart studying",
+        "Efficient",
+        "Cheating",
+        "Only bad if the teacher finds out"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tests measure what YOU know. Using outside help during a test is cheating — regardless of whether anyone finds out.",
+      "points": 150
+    },
+    {
+      "id": "q4",
+      "question": "You use AI to help with a group project but don't tell your teammates.",
+      "options": [
+        "Good leadership",
+        "Helpful and efficient",
+        "Unethical — the group deserves to know",
+        "Fine as long as the result is good"
+      ],
+      "correctIndex": 2,
+      "explanation": "Group work depends on honesty and shared effort. Hiding AI use breaks trust with your teammates.",
+      "points": 100
+    },
+    {
+      "id": "q5",
+      "question": "AI gives you an answer you're not sure is correct. What should you do?",
+      "options": [
+        "Trust it — AI is usually right",
+        "Submit it without thinking",
+        "Ignore it and start over",
+        "Verify it using another source before using it"
+      ],
+      "correctIndex": 3,
+      "explanation": "AI can make mistakes, even confidently. Always check important information against reliable sources.",
+      "points": 125
+    },
+    {
+      "id": "q6",
+      "question": "You generate AI art in a famous artist's exact style and post it online claiming it's your original work.",
+      "options": [
+        "Creative and original",
+        "Only wrong if you sell it",
+        "Fine — AI did the work",
+        "Unethical — you're misrepresenting someone else's creative identity"
+      ],
+      "correctIndex": 3,
+      "explanation": "Claiming AI-generated work as fully original, especially when imitating a real artist's style, misrepresents both the process and the source of inspiration.",
+      "points": 150
+    },
+    {
+      "id": "q7",
+      "question": "You use AI to brainstorm ideas for your essay, then write the whole thing in your own words.",
+      "options": [
+        "Cheating",
+        "Lazy shortcut",
+        "Responsible — you did the real work",
+        "Against most school policies"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using AI to spark ideas while doing the actual writing yourself is a legitimate and responsible workflow.",
+      "points": 100
+    },
+    {
+      "id": "q8",
+      "question": "You paste a classmate's personal information into an AI tool to get help writing about them.",
+      "options": [
+        "Helpful research",
+        "Normal",
+        "A privacy violation",
+        "Fine if the tool is secure"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sharing someone else's personal data with AI tools — without their permission — is a serious privacy violation.",
+      "points": 125
+    },
+    {
+      "id": "q9",
+      "question": "You stop trying to solve problems on your own and let AI handle everything for you.",
+      "options": [
+        "Efficient and modern",
+        "Harmful to your own skill development",
+        "A smart use of technology",
+        "The future of learning"
+      ],
+      "correctIndex": 1,
+      "explanation": "Over-relying on AI prevents you from building critical thinking and problem-solving skills you'll need throughout life.",
+      "points": 125
+    },
+    {
+      "id": "q10",
+      "question": "You clearly disclose in your project that AI helped you generate certain content.",
+      "options": [
+        "Unnecessary",
+        "Honest and the right thing to do",
+        "Confusing for the audience",
+        "Makes your work look weaker"
+      ],
+      "correctIndex": 1,
+      "explanation": "Transparency about AI use builds trust and shows integrity. It's the responsible thing to do.",
+      "points": 100
+    },
+    {
+      "id": "q11",
+      "question": "You use AI to rewrite your paragraph so it sounds more impressive, then submit it without mentioning it.",
+      "options": [
+        "Good editing strategy",
+        "Only wrong if you changed the meaning",
+        "Fine as long as the ideas were yours",
+        "Unethical — it replaces your authentic voice without disclosure"
+      ],
+      "correctIndex": 3,
+      "explanation": "When AI substantially rewrites your work and you don't disclose it, you're presenting someone else's phrasing as your own.",
+      "points": 125
+    },
+    {
+      "id": "q12",
+      "question": "What is the most responsible way to use AI on a school assignment?",
+      "options": [
+        "Let AI do everything to save time",
+        "Hide that you used AI so you don't get in trouble",
+        "Use AI to support your thinking, verify what it gives you, and be honest about it",
+        "Use AI blindly — it's more reliable than you"
+      ],
+      "correctIndex": 2,
+      "explanation": "Responsible AI use means staying in the driver's seat: thinking critically, checking results, and being transparent.",
+      "points": 100
+    },
+    {
+      "id": "q13",
+      "question": "You create a deepfake video of a classmate doing something embarrassing and share it as a joke.",
+      "options": [
+        "Harmless if it's funny",
+        "Harmful and potentially illegal — it uses someone's likeness without consent",
+        "Fine if you delete it afterward",
+        "Only wrong if they find out"
+      ],
+      "correctIndex": 1,
+      "explanation": "Deepfakes of real people without consent can cause serious emotional harm and may be illegal in many places.",
+      "points": 175
+    },
+    {
+      "id": "q14",
+      "question": "You notice an AI image generator keeps producing stereotyped images of certain groups of people. What should you do?",
+      "options": [
+        "Use it anyway — it's just AI",
+        "Recognize the bias, report it, and consider alternative tools",
+        "Assume it's accurate",
+        "Ignore it since you didn't program it"
+      ],
+      "correctIndex": 1,
+      "explanation": "AI tools reflect biases in their training data. Recognizing and pushing back against that bias is part of using AI responsibly.",
+      "points": 150
+    },
+    {
+      "id": "q15",
+      "question": "An AI tool offers to write a fake review for a restaurant to help your friend's business.",
+      "options": [
+        "Helpful — your friend needs it",
+        "Deceptive and unethical — fake reviews mislead real people",
+        "Fine as long as it sounds believable",
+        "OK if the restaurant is actually good"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fake reviews deceive consumers and damage trust in review systems. Even AI-generated ones are dishonest.",
+      "points": 150
+    },
+    {
+      "id": "q16",
+      "question": "You use AI to translate a book passage for class. Is this ethical?",
+      "options": [
+        "Never — translation must be manual",
+        "It depends on the assignment — if translation skill is being assessed, it bypasses that learning",
+        "Always fine — translation tools have existed for decades",
+        "Only ethical if you speak the language already"
+      ],
+      "correctIndex": 1,
+      "explanation": "Context matters. If the goal is to build language skills, using AI translation defeats the purpose. If it's to access content, it might be fine.",
+      "points": 150
+    },
+    {
+      "id": "q17",
+      "question": "You use AI to generate a photo of a real politician saying something they never said.",
+      "options": [
+        "Fine if it's clearly labeled as satire",
+        "Creative expression",
+        "Misinformation — this kind of content can cause real-world harm",
+        "OK if you don't share it publicly"
+      ],
+      "correctIndex": 2,
+      "explanation": "AI-generated fake images of real public figures, especially in political contexts, can spread dangerous misinformation.",
+      "points": 175
+    },
+    {
+      "id": "q18",
+      "question": "You ask AI to write a persuasive speech arguing for a position you don't actually believe in.",
+      "options": [
+        "Unethical — you must believe what you say",
+        "Lazy writing",
+        "Fine — understanding opposing viewpoints is a valid learning exercise",
+        "Only OK if you tell the audience"
+      ],
+      "correctIndex": 2,
+      "explanation": "Writing or practicing arguments for positions you disagree with is a classic critical thinking exercise. Context matters though.",
+      "points": 125
+    },
+    {
+      "id": "q19",
+      "question": "An AI art tool you're using was trained on copyrighted images without artists' permission. What's the ethical concern?",
+      "options": [
+        "None — training data doesn't matter",
+        "The tool might generate low-quality images",
+        "The original artists weren't compensated or credited for work that trained the model",
+        "It makes AI art less creative"
+      ],
+      "correctIndex": 2,
+      "explanation": "Many AI image tools were trained on copyrighted art scraped from the internet. The artists whose work trained these models often had no say and received nothing.",
+      "points": 175
+    },
+    {
+      "id": "q20",
+      "question": "Your school's AI tool shows very different results for students with different names. What does this suggest?",
+      "options": [
+        "The students are different skill levels",
+        "The tool might have algorithmic bias in how it treats students",
+        "Names don't affect AI",
+        "The tool is working correctly"
+      ],
+      "correctIndex": 1,
+      "explanation": "When AI treats people differently based on names (which often correlate with race or background), it may reflect biased training data — a serious equity concern.",
+      "points": 175
+    },
+    {
+      "id": "q21",
+      "question": "You use AI to generate song lyrics and submit them to a songwriting competition without disclosing AI use.",
+      "options": [
+        "Fine — you prompted it",
+        "OK if the lyrics are original",
+        "Deceptive if the competition expects human creativity",
+        "Always acceptable"
+      ],
+      "correctIndex": 2,
+      "explanation": "If a competition assumes human authorship and you don't disclose AI involvement, you're misrepresenting your work — even if the output is good.",
+      "points": 150
+    },
+    {
+      "id": "q22",
+      "question": "A company uses AI to screen job applications and it keeps rejecting women for tech roles. What is the most likely explanation?",
+      "options": [
+        "Women are less qualified for tech roles",
+        "The AI was trained on historical data that reflected past gender bias in hiring",
+        "The AI is working perfectly",
+        "There aren't enough women applying"
+      ],
+      "correctIndex": 1,
+      "explanation": "AI trained on biased historical data learns to reproduce those biases. This is a real problem that has affected actual hiring systems.",
+      "points": 175
+    },
+    {
+      "id": "q23",
+      "question": "You share screenshots of private conversations with an AI to post online for laughs.",
+      "options": [
+        "Funny and harmless",
+        "Fine since AI isn't a real person",
+        "Potentially a privacy issue if the conversations contain personal details about yourself or others",
+        "Always acceptable"
+      ],
+      "correctIndex": 2,
+      "explanation": "Even AI conversations can contain private thoughts, sensitive information, or details about others — sharing them publicly can be a privacy risk.",
+      "points": 125
+    },
+    {
+      "id": "q24",
+      "question": "You use AI to help proofread and catch grammar errors in your essay, then edit it yourself.",
+      "options": [
+        "Cheating",
+        "A responsible use of AI as a writing tool",
+        "Only OK if the teacher approves every use",
+        "Lazy — you should catch errors yourself"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using AI like a spell-checker or grammar assistant while doing the actual writing yourself is generally considered responsible and appropriate.",
+      "points": 100
+    },
+    {
+      "id": "q25",
+      "question": "An AI chatbot gives you medical advice that sounds very confident. You should:",
+      "options": [
+        "Follow it — AI has access to a lot of data",
+        "Share it with everyone you know",
+        "Accept it if it matches what you already believe",
+        "Treat it as a starting point and verify with an actual doctor"
+      ],
+      "correctIndex": 3,
+      "explanation": "AI can be confidently wrong on medical topics. Always consult a qualified healthcare professional for health decisions.",
+      "points": 150
+    },
+    {
+      "id": "q26",
+      "question": "You use an AI tool to clone someone's voice to prank call a friend.",
+      "options": [
+        "Funny and harmless",
+        "Potentially harmful — voice cloning can be used for fraud and causes real distress",
+        "Fine if they're your friend",
+        "Only wrong if you pretend to be someone dangerous"
+      ],
+      "correctIndex": 1,
+      "explanation": "Voice cloning technology can cause real fear and is increasingly used for fraud. Even a 'prank' can cause harm and erode trust.",
+      "points": 175
+    },
+    {
+      "id": "q27",
+      "question": "What should you consider before entering personal information into a free AI tool online?",
+      "options": [
+        "Nothing — free tools are always safe",
+        "Only your name matters",
+        "How the company stores and uses your data, and whether it's shared with third parties",
+        "Whether the website looks professional"
+      ],
+      "correctIndex": 2,
+      "explanation": "Free AI tools often monetize your data. You should always read privacy policies and be cautious about what personal information you share.",
+      "points": 150
+    },
+    {
+      "id": "q28",
+      "question": "AI-generated content is spreading false information about a local election. What is your responsibility as someone who sees it?",
+      "options": [
+        "Share it if it matches your opinion",
+        "Ignore it",
+        "Don't engage with or spread it, and report it if possible",
+        "Create more content to counter it"
+      ],
+      "correctIndex": 2,
+      "explanation": "You don't have to be the one who created misinformation to help stop it. Not sharing it and reporting it are responsible actions.",
+      "points": 150
+    },
+    {
+      "id": "q29",
+      "question": "You generate a realistic-looking news article with AI about an event that never happened. What are the ethical concerns?",
+      "options": [
+        "None — AI-generated content is clearly labeled by default",
+        "It could look convincing enough to spread as real news and mislead people",
+        "It's only a problem if it's about a real person",
+        "There are no concerns if you share it on social media"
+      ],
+      "correctIndex": 1,
+      "explanation": "AI can produce very convincing fake text. Creating fake news articles can spread misinformation and damage public trust.",
+      "points": 175
+    },
+    {
+      "id": "q30",
+      "question": "You're writing a research paper and use AI to summarize academic articles. You cite the original articles, not the AI summary. Is this ethical?",
+      "options": [
+        "No — you must manually read everything",
+        "It's a gray area: citing originals is right, but you should note that AI helped you summarize",
+        "Yes — AI summaries are always accurate enough to cite from",
+        "Only ethical if you paid for the AI tool"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using AI to help read and summarize is a real practice, but AI can misrepresent sources. Disclosing your process and verifying accuracy is the right move.",
+      "points": 175
+    },
+    {
+      "id": "q31",
+      "question": "A company uses facial recognition AI to track students on a school campus. What is the main ethical concern?",
+      "options": [
+        "It might not work on all devices",
+        "It's expensive to implement",
+        "It collects biometric data on minors without meaningful consent and could be misused",
+        "Students might not look at the camera"
+      ],
+      "correctIndex": 2,
+      "explanation": "Biometric surveillance of minors raises serious consent, privacy, and data security concerns — especially when students and parents have little control over the data.",
+      "points": 175
+    },
+    {
+      "id": "q32",
+      "question": "You use AI to help you study for a test by quizzing yourself. Is this ethical?",
+      "options": [
+        "No — all AI use related to school is cheating",
+        "Yes — using AI as a study and practice tool is responsible and builds your knowledge",
+        "Only if the teacher approves every session",
+        "It depends on your grade level"
+      ],
+      "correctIndex": 1,
+      "explanation": "Practicing with AI-generated quiz questions, flashcards, or explanations is a great learning tool — it builds your knowledge rather than replacing it.",
+      "points": 100
+    },
+    {
+      "id": "q33",
+      "question": "An AI system is used to decide whether a student gets into a special program. No human reviews the decision. What's the problem?",
+      "options": [
+        "AI decisions are faster, so this is fine",
+        "High-stakes decisions about people's lives should have human oversight — AI can make unfair mistakes",
+        "The problem is the cost of the AI system",
+        "There's no problem if the AI was well-trained"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using AI for high-stakes decisions without human review removes accountability and the ability to catch errors or biases that affect real people.",
+      "points": 175
+    },
+    {
+      "id": "q34",
+      "question": "You generate a photorealistic image of a classmate in an embarrassing situation and show it to your friends.",
+      "options": [
+        "Fine — it's just an image",
+        "Funny if everyone laughs",
+        "Harmful and possibly illegal — it violates their privacy and dignity",
+        "OK as long as you don't post it online"
+      ],
+      "correctIndex": 2,
+      "explanation": "Creating realistic fake images of real people without consent — even without posting them — can be considered harassment or defamation.",
+      "points": 175
+    },
+    {
+      "id": "q35",
+      "question": "You notice an AI writing tool gives much more positive feedback to students named 'Emily' than students named 'Deshawn.' What should you do?",
+      "options": [
+        "Nothing — it's just a program",
+        "Assume the AI is correct",
+        "Recognize it as potential bias, report it, and don't use the tool as a measure of student quality",
+        "Use a different name when submitting"
+      ],
+      "correctIndex": 2,
+      "explanation": "AI systems that treat people differently based on names or demographics have embedded bias. Reporting it and pushing back is the right response.",
+      "points": 175
+    },
+    {
+      "id": "q36",
+      "question": "You're using AI to create images for a nonprofit campaign. You use a photo of a real person without their permission. What's the issue?",
+      "options": [
+        "No issue — it's for a good cause",
+        "Using someone's image without consent violates their rights, even for nonprofit work",
+        "Only an issue if it's a famous person",
+        "Fine as long as you don't profit from it"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using someone's image — even in AI tools — without consent is a rights violation regardless of your intentions.",
+      "points": 150
+    },
+    {
+      "id": "q37",
+      "question": "AI generates a story featuring a real classmate as a villain. You share it with the class. What's the ethical issue?",
+      "options": [
+        "No issue — it's fiction",
+        "It could damage the classmate's reputation and cause emotional harm, even if labeled fiction",
+        "Fine as long as the story is good",
+        "Only wrong if the classmate complains"
+      ],
+      "correctIndex": 1,
+      "explanation": "Creating and sharing fictional stories that negatively portray real people — especially classmates — can be a form of bullying or defamation.",
+      "points": 150
+    },
+    {
+      "id": "q38",
+      "question": "You ask AI to help you write a text message to a friend going through a hard time. Is this ethical?",
+      "options": [
+        "Absolutely not — all personal communication must be 100% your own words",
+        "Yes, if it helps you express care you genuinely feel and you review it to make sure it sounds like you",
+        "Only if your friend knows you used AI",
+        "No — AI can't understand emotions"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using AI as a drafting tool for personal communication isn't inherently wrong — what matters is that the care you're expressing is genuine and you own the message.",
+      "points": 125
+    },
+    {
+      "id": "q39",
+      "question": "AI tools require huge amounts of energy to run. What is one ethical consideration this raises?",
+      "options": [
+        "AI tools will become too expensive for students",
+        "None — technology always improves efficiency",
+        "The environmental cost of AI use is a real consideration, and we should use AI thoughtfully",
+        "Energy concerns are only a problem in other countries"
+      ],
+      "correctIndex": 2,
+      "explanation": "Large AI systems consume enormous amounts of electricity. Thinking about when AI use is worth its environmental cost is part of responsible technology use.",
+      "points": 150
+    },
+    {
+      "id": "q40",
+      "question": "You use AI to write a college application essay but it gets your personality perfectly right because you gave it detailed notes. Is this ethical?",
+      "options": [
+        "Yes — it's your personality so it's still you",
+        "No — college essays are meant to reflect your own writing ability and voice, not AI's",
+        "Fine if no one will know",
+        "It depends on how good the essay is"
+      ],
+      "correctIndex": 1,
+      "explanation": "College applications are evaluating you — your writing, your thinking, your voice. Using AI to write them misrepresents who you are to admissions.",
+      "points": 175
+    },
+    {
+      "id": "q41",
+      "question": "A company's AI decides to show only high-paying job ads to men and lower-paying ones to women. This is an example of:",
+      "options": [
+        "Efficient targeting",
+        "Personalized marketing",
+        "Algorithmic discrimination that reinforces gender inequality",
+        "Good business practice"
+      ],
+      "correctIndex": 2,
+      "explanation": "AI that enforces or amplifies existing social inequalities — even without intent — is causing real harm and is an ethical failure.",
+      "points": 175
+    },
+    {
+      "id": "q42",
+      "question": "You find an AI tool that can access and summarize your school's private grade database. Using it to look up other students' grades is:",
+      "options": [
+        "Fine — you're just reading data",
+        "Smart research",
+        "A serious privacy and ethics violation",
+        "OK if you don't share what you find"
+      ],
+      "correctIndex": 2,
+      "explanation": "Accessing others' private educational records without permission is both unethical and illegal under many privacy laws.",
+      "points": 175
+    },
+    {
+      "id": "q43",
+      "question": "When an AI makes a mistake that harms someone, who is responsible?",
+      "options": [
+        "No one — AI is just software",
+        "The AI itself",
+        "Responsibility is shared among the developers, deployers, and users who made decisions about how it was built and used",
+        "Only the company that sold it"
+      ],
+      "correctIndex": 2,
+      "explanation": "AI doesn't act on its own. Responsibility for AI harm is shared across those who created it, deployed it, and chose to use it.",
+      "points": 175
+    },
+    {
+      "id": "q44",
+      "question": "You use AI to help caption your social media photos for accessibility. This is:",
+      "options": [
+        "Unnecessary — most people don't need captions",
+        "A waste of time",
+        "A great use of AI to make your content more inclusive for people with visual impairments",
+        "Only important for professional accounts"
+      ],
+      "correctIndex": 2,
+      "explanation": "Using AI to generate alt text or captions is a thoughtful, inclusive use of technology that helps people with visual impairments access your content.",
+      "points": 100
+    },
+    {
+      "id": "q45",
+      "question": "Your school uses an AI behavior-prediction tool to flag 'at-risk' students. What's the biggest ethical risk?",
+      "options": [
+        "It might be too expensive",
+        "It could unfairly label students based on biased data, affecting how teachers and staff treat them",
+        "Students might not like being monitored",
+        "It might not catch every at-risk student"
+      ],
+      "correctIndex": 1,
+      "explanation": "Predictive AI tools can bake in historical biases and create self-fulfilling prophecies — students labeled 'at-risk' may be treated differently in ways that hurt their actual outcomes.",
+      "points": 175
+    },
+    {
+      "id": "q46",
+      "question": "You ask AI to help you generate a list of debate arguments on both sides of an issue. This is:",
+      "options": [
+        "Unethical — you should form your own opinions",
+        "A good use of AI to explore perspectives, as long as you critically evaluate the arguments yourself",
+        "Cheating if it's for a class debate",
+        "Useful only if you agree with both sides"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using AI to generate multiple perspectives on an issue is a strong critical thinking strategy — the key is evaluating those arguments yourself.",
+      "points": 125
+    },
+    {
+      "id": "q47",
+      "question": "An AI tool labels photos of dark-skinned people with offensive tags. What does this most likely indicate?",
+      "options": [
+        "The AI is correct",
+        "The training data lacked diversity and the company failed to test for racial bias",
+        "Dark-skinned people are misrepresented on the internet",
+        "The AI needs more computing power"
+      ],
+      "correctIndex": 1,
+      "explanation": "This is a real documented problem. AI systems trained on unrepresentative or biased data reproduce — and can amplify — real-world racism.",
+      "points": 175
+    },
+    {
+      "id": "q48",
+      "question": "You use AI to create music that samples 10 seconds of a popular copyrighted song. What is the ethical issue?",
+      "options": [
+        "No issue — 10 seconds is too short to matter",
+        "Only a problem if the song is still in the charts",
+        "Using copyrighted material without permission or licensing is a legal and ethical concern, even with AI",
+        "Fine as long as you credit the original artist"
+      ],
+      "correctIndex": 2,
+      "explanation": "Copyright applies to AI-generated content that incorporates protected material. Credit alone doesn't replace permission or licensing.",
+      "points": 150
+    },
+    {
+      "id": "q49",
+      "question": "You're worried about what AI companies might do with your data. What is the most responsible action?",
+      "options": [
+        "Stop using technology entirely",
+        "Read privacy policies, use AI tools with strong data protections, and limit what personal info you share",
+        "Assume companies are trustworthy",
+        "Only worry if you're famous"
+      ],
+      "correctIndex": 1,
+      "explanation": "Being informed about how your data is used and taking steps to protect it is an important part of digital citizenship.",
+      "points": 150
+    },
+    {
+      "id": "q50",
+      "question": "AI could soon replace many jobs. What is the most ethical approach society should take?",
+      "options": [
+        "Ban AI to protect jobs",
+        "Let the market decide — workers should adapt or fail",
+        "Ignore it — it won't happen soon",
+        "Think carefully about retraining workers, fair wages, and who benefits from AI productivity gains"
+      ],
+      "correctIndex": 3,
+      "explanation": "AI's impact on employment is real. Ethical thinking about how to support affected workers and share economic gains fairly is a major societal challenge.",
+      "points": 175
+    },
+    {
+      "id": "q51",
+      "question": "You use AI to help plan meals for the week and build a grocery list. This is:",
+      "options": [
+        "An irresponsible use of technology",
+        "A perfectly fine and helpful personal use of AI",
+        "Cheating — you should plan your own meals",
+        "Only OK if you're a professional chef"
+      ],
+      "correctIndex": 1,
+      "explanation": "Using AI for personal productivity tasks like meal planning is a completely legitimate and positive use of the technology.",
+      "points": 75
+    },
+    {
+      "id": "q52",
+      "question": "You find a deepfake video of a public figure online. What should you do before sharing it?",
+      "options": [
+        "Share it immediately — it's probably true",
+        "Verify it with multiple credible sources before sharing anything",
+        "Share it but add a disclaimer",
+        "Only share it if the person is someone you dislike"
+      ],
+      "correctIndex": 1,
+      "explanation": "Deepfakes are becoming harder to detect. Verifying before sharing is critical to not accidentally spreading misinformation.",
+      "points": 150
+    },
+    {
+      "id": "q53",
+      "question": "An AI recommendation system keeps showing you the same type of news, never challenging your views. This is called:",
+      "options": [
+        "Personalization",
+        "Good user experience design",
+        "A filter bubble — it limits your exposure to diverse perspectives and can reinforce bias",
+        "A necessary feature of AI"
+      ],
+      "correctIndex": 2,
+      "explanation": "Filter bubbles are a real consequence of AI recommendation systems. Being aware of them and seeking out diverse viewpoints is part of responsible media consumption.",
+      "points": 150
+    },
+    {
+      "id": "q54",
+      "question": "Your friend uses AI to cheat and gets a better grade than you. How should you handle it?",
+      "options": [
+        "Start cheating too — it's unfair",
+        "Report them immediately without talking to them first",
+        "Recognize that cheating undermines learning for them and fairness for others — consider talking to them or the teacher",
+        "Ignore it — it doesn't affect you"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cheating harms the cheater's learning and the fairness of the classroom. Addressing it thoughtfully — whether through conversation or reporting — is the ethical choice.",
+      "points": 150
+    },
+    {
+      "id": "q55",
+      "question": "You use AI to write a heartfelt apology letter to a friend you hurt. Is this ethical?",
+      "options": [
+        "Yes — as long as you mean the apology and review the letter to make sure it reflects your true feelings",
+        "No — apologies must always be 100% your own words",
+        "Only if your friend knows you used AI",
+        "No — AI cannot understand emotions so the letter will be fake"
+      ],
+      "correctIndex": 0,
+      "explanation": "The sincerity of an apology comes from your intentions and actions. Using AI to help express those feelings isn't inherently dishonest — what matters is that you mean it.",
+      "points": 125
+    }
+  ],
+  "technicalQuestions": [
+    {
+      "id": "t1",
+      "question": "What is the main job of the Checkpoint Loader node in ComfyUI?",
+      "options": [
+        "It compresses images to save disk space",
+        "It loads a trained AI model's weights so the pipeline can generate images",
+        "It sends your prompt to the internet for processing",
+        "It controls how many images are saved per run"
+      ],
+      "correctIndex": 1,
+      "explanation": "The Checkpoint Loader loads the core trained model (its weights/parameters) that everything else in the pipeline relies on.",
+      "points": 200
+    },
+    {
+      "id": "t2",
+      "question": "What does CLIP do when you type a text prompt in ComfyUI?",
+      "options": [
+        "It resizes the output image to match your screen",
+        "It saves your prompt history to disk",
+        "It converts your text into numerical data (embeddings) the AI model can understand",
+        "It removes inappropriate words from your prompt"
+      ],
+      "correctIndex": 2,
+      "explanation": "CLIP is a model that translates natural language text into a format (embeddings) that guides the image generation model.",
+      "points": 200
+    },
+    {
+      "id": "t3",
+      "question": "In ComfyUI, what does the VAE Decode node do?",
+      "options": [
+        "It converts a finished image into a text description",
+        "It turns compressed latent space data into a visible pixel image",
+        "It encrypts your output so others can't copy it",
+        "It adds a watermark to generated images"
+      ],
+      "correctIndex": 1,
+      "explanation": "The VAE Decode takes the compressed latent representation the model works with internally and decodes it into actual pixels you can see.",
+      "points": 200
+    },
+    {
+      "id": "t4",
+      "question": "What happens during the KSampler's denoising process?",
+      "options": [
+        "It removes grain from scanned photos",
+        "It adds random noise to the prompt to create variety",
+        "It gradually refines a noisy starting image into a coherent output, step by step",
+        "It samples color from a reference image"
+      ],
+      "correctIndex": 2,
+      "explanation": "The KSampler iteratively removes noise over many steps, slowly shaping random noise into an image guided by your prompt.",
+      "points": 200
+    },
+    {
+      "id": "t5",
+      "question": "What does the 'seed' value control in a ComfyUI workflow?",
+      "options": [
+        "How many images are generated at once",
+        "The resolution of the output image",
+        "Which GPU is used for processing",
+        "The starting random state — using the same seed with the same settings produces the same image"
+      ],
+      "correctIndex": 3,
+      "explanation": "The seed initializes the random noise pattern. Same seed + same settings = reproducible result. Change the seed and you get a different image.",
+      "points": 200
+    },
+    {
+      "id": "t6",
+      "question": "If you set CFG scale very high (like 20+) in ComfyUI, what is most likely to happen?",
+      "options": [
+        "The image generates faster",
+        "The image will be much higher resolution",
+        "The model may follow the prompt so strictly that the image looks unnatural or over-sharpened",
+        "The model ignores the prompt entirely"
+      ],
+      "correctIndex": 2,
+      "explanation": "CFG (Classifier-Free Guidance) controls how strictly the model follows the prompt. Too high and the result becomes distorted or artifact-heavy.",
+      "points": 225
+    },
+    {
+      "id": "t7",
+      "question": "What does a ControlNet node add to a ComfyUI workflow?",
+      "options": [
+        "It controls what file format the image is saved in",
+        "It provides structural guidance — like a pose, depth map, or edge map — to influence image composition",
+        "It limits how much VRAM the workflow uses",
+        "It prevents the AI from generating copyrighted content"
+      ],
+      "correctIndex": 1,
+      "explanation": "ControlNet lets you give the model structural constraints (like a skeleton pose or architectural edges) so the output matches a specific layout.",
+      "points": 225
+    },
+    {
+      "id": "t8",
+      "question": "What is a LoRA and how does it work in ComfyUI?",
+      "options": [
+        "A LoRA is a type of noise sampler that speeds up generation",
+        "A LoRA is a small trained file that nudges a base model toward a specific style or subject without retraining the whole model",
+        "A LoRA is a type of checkpoint that replaces the base model entirely",
+        "A LoRA controls the latent space dimensions of the output"
+      ],
+      "correctIndex": 1,
+      "explanation": "LoRAs (Low-Rank Adaptation) are lightweight add-ons that adjust model behavior for a specific style or concept by modifying a small portion of the model's weights.",
+      "points": 225
+    },
+    {
+      "id": "t9",
+      "question": "In Image-to-Image workflows, what does the 'denoise' value control?",
+      "options": [
+        "How much of the original image is preserved vs. how much the AI changes it",
+        "Whether the output is saved as a PNG or JPEG",
+        "How much RAM the image takes up",
+        "The sharpness of fine details in the output"
+      ],
+      "correctIndex": 0,
+      "explanation": "Denoise strength (0–1) controls how much the model departs from the input image. Low values preserve more of the original; high values give the AI more creative control.",
+      "points": 225
+    },
+    {
+      "id": "t10",
+      "question": "Why might you increase the number of sampling steps in ComfyUI?",
+      "options": [
+        "More steps always makes the image generate faster",
+        "More steps reduces how much VRAM the workflow uses",
+        "More steps gives the model more iterations to refine the image, often improving detail",
+        "More steps allows you to use a smaller checkpoint file"
+      ],
+      "correctIndex": 2,
+      "explanation": "Each step is one round of denoising. More steps = more refinement passes, which often leads to sharper, more detailed results — but also takes longer.",
+      "points": 200
+    },
+    {
+      "id": "t11",
+      "question": "What does 'latent space' refer to in AI image generation?",
+      "options": [
+        "The folder where ComfyUI saves output images",
+        "A compressed internal representation of image data that the model works with before decoding to pixels",
+        "The time delay between when you press run and when the image appears",
+        "The maximum image resolution the model supports"
+      ],
+      "correctIndex": 1,
+      "explanation": "Latent space is a compressed, abstract mathematical space where image data is processed. The VAE encodes images into this space and decodes them back out.",
+      "points": 225
+    },
+    {
+      "id": "t12",
+      "question": "What is the difference between a positive and negative prompt in ComfyUI?",
+      "options": [
+        "Positive prompts are for photos; negative prompts are for illustrations",
+        "The positive prompt describes what you want; the negative prompt describes what you want the model to avoid",
+        "Positive prompts use more tokens; negative prompts use fewer",
+        "There is no difference — they are the same input"
+      ],
+      "correctIndex": 1,
+      "explanation": "Positive prompts guide the model toward desired content; negative prompts steer it away from unwanted elements like blurriness or extra limbs.",
+      "points": 200
+    },
+    {
+      "id": "t13",
+      "question": "What does the 'scheduler' setting in the KSampler control?",
+      "options": [
+        "When the workflow runs automatically each day",
+        "The order in which nodes execute in the graph",
+        "How much noise is removed at each step — it controls the denoising schedule across all steps",
+        "How many images are generated in a batch"
+      ],
+      "correctIndex": 2,
+      "explanation": "The scheduler determines the pattern of noise removal across steps. Different schedulers (like Karras or DPM) produce different results in quality and generation style.",
+      "points": 225
+    },
+    {
+      "id": "t14",
+      "question": "What does the 'Empty Latent Image' node do at the start of a text-to-image workflow?",
+      "options": [
+        "It clears all cached images from previous runs",
+        "It loads a blank canvas from your hard drive",
+        "It creates a tensor of random noise at the specified resolution that serves as the starting point for generation",
+        "It reserves GPU memory for the workflow"
+      ],
+      "correctIndex": 2,
+      "explanation": "The Empty Latent Image creates a randomly initialized noise tensor at your chosen dimensions. This is what the KSampler begins denoising from.",
+      "points": 225
+    },
+    {
+      "id": "t15",
+      "question": "In ComfyUI, what does an 'upscale' node typically do?",
+      "options": [
+        "It increases the CFG scale of the workflow",
+        "It makes the image file size smaller for sharing online",
+        "It increases the resolution of the generated image, often using AI or mathematical methods",
+        "It replaces the checkpoint model with a higher-quality one"
+      ],
+      "correctIndex": 2,
+      "explanation": "Upscale nodes increase image resolution — using methods like nearest neighbor, Lanczos, or AI upscalers like ESRGAN to add detail at larger sizes.",
+      "points": 200
+    },
+    {
+      "id": "t16",
+      "question": "What is 'inpainting' in the context of ComfyUI?",
+      "options": [
+        "Generating an entirely new image from a text prompt",
+        "Recoloring a black and white photograph",
+        "Masking a specific region of an image so the AI regenerates only that area",
+        "Saving a workflow as a template for reuse"
+      ],
+      "correctIndex": 2,
+      "explanation": "Inpainting lets you select (mask) a portion of an existing image and have the AI fill in or replace only that region, preserving the rest.",
+      "points": 225
+    },
+    {
+      "id": "t17",
+      "question": "If two ComfyUI nodes are NOT connected by a wire, what happens?",
+      "options": [
+        "They run in parallel automatically",
+        "The workflow fails to load",
+        "They run independently — unconnected nodes don't share data and may not run at all",
+        "ComfyUI connects them automatically based on matching types"
+      ],
+      "correctIndex": 2,
+      "explanation": "In ComfyUI, data flows only through connections. Unconnected nodes are isolated — they won't receive or send data unless wired into the graph.",
+      "points": 200
+    },
+    {
+      "id": "t18",
+      "question": "What does the VAE Encode node do in an Image-to-Image workflow?",
+      "options": [
+        "It converts a pixel image into a compressed latent representation the model can work with",
+        "It converts the output image into a text description",
+        "It encrypts the image so it cannot be copied",
+        "It applies color grading to the output image"
+      ],
+      "correctIndex": 0,
+      "explanation": "VAE Encode takes an existing pixel image and compresses it into latent space, so the KSampler can use it as a starting point for img2img generation.",
+      "points": 225
+    },
+    {
+      "id": "t19",
+      "question": "What is a 'workflow' in ComfyUI?",
+      "options": [
+        "A type of AI model checkpoint",
+        "A step-by-step written guide for using AI tools",
+        "A connected graph of nodes that defines a complete image generation pipeline",
+        "A batch of prompts processed at once"
+      ],
+      "correctIndex": 2,
+      "explanation": "A ComfyUI workflow is a visual node graph that chains together all the operations — loading models, encoding prompts, sampling, decoding — needed to generate an image.",
+      "points": 200
+    },
+    {
+      "id": "t20",
+      "question": "Why is VRAM (video memory) important in ComfyUI workflows?",
+      "options": [
+        "VRAM stores your workflow files between sessions",
+        "AI models and the data they process must fit in GPU VRAM — running out causes the generation to fail or slow dramatically",
+        "VRAM controls the color depth of generated images",
+        "VRAM is only relevant for saving large image files"
+      ],
+      "correctIndex": 1,
+      "explanation": "AI models are large and require VRAM to run on your GPU. If your model and workflow data exceed available VRAM, ComfyUI may crash, offload to slow system RAM, or fail entirely.",
+      "points": 225
+    }
+  ],
+  "careers": [
+    {
+      "id": "c1",
+      "title": "AI Workflow Designer",
+      "description": "Design and optimize AI-powered creative pipelines for studios and teams.",
+      "companies": ["Adobe", "Various Tech Companies", "Creative Studios"],
+      "whyTexasMatters": "AI and tech industries are growing rapidly across Texas, with major hubs in Austin, Dallas, and Houston.",
+      "requiredBadgeId": "badge_general_ai"
+    },
+    {
+      "id": "c2",
+      "title": "Technical Artist",
+      "description": "Bridge the gap between art and technology, building tools and pipelines for game and film production.",
+      "companies": ["Epic Games", "EA", "ILM", "Various Game Studios"],
+      "whyTexasMatters": "Texas is home to major game studios and a booming tech scene.",
+      "requiredBadgeId": "badge_general_ai"
+    },
+    {
+      "id": "c3",
+      "title": "Creative Technologist",
+      "description": "Use emerging technologies like AI, AR/VR, and generative tools to create innovative experiences.",
+      "companies": ["Various Tech Companies", "Creative Agencies"],
+      "whyTexasMatters": "AI and tech industries are growing rapidly.",
+      "requiredBadgeId": "badge_general_ai"
+    },
+    {
+      "id": "c4",
+      "title": "AI Tools Developer",
+      "description": "Build the software tools and plugins that creative professionals use to work with AI.",
+      "companies": ["Various Tech Companies"],
+      "whyTexasMatters": "AI and tech industries are growing rapidly.",
+      "requiredBadgeId": "badge_general_ai"
+    },
+    {
+      "id": "c5",
+      "title": "Prompt Engineer",
+      "description": "Craft and refine the text instructions that guide AI models to produce desired results.",
+      "companies": ["Various Tech Companies"],
+      "whyTexasMatters": "AI and tech industries are growing rapidly.",
+      "requiredBadgeId": "badge_general_ai"
+    },
+    {
+      "id": "c6",
+      "title": "AI Ethicist",
+      "description": "Evaluate the social, legal, and moral implications of AI systems and help organizations deploy AI responsibly.",
+      "companies": ["Tech Companies", "Government Agencies", "Universities"],
+      "whyTexasMatters": "AI ethics is a growing field as governments and corporations grapple with AI's societal impact.",
+      "requiredBadgeId": "badge_general_ai"
+    },
+    {
+      "id": "c7",
+      "title": "Data Scientist",
+      "description": "Analyze large datasets and build models to help organizations make data-driven decisions.",
+      "companies": ["Various Tech Companies"],
+      "whyTexasMatters": "AI and tech industries are growing rapidly.",
+      "requiredBadgeId": "badge_general_ai"
+    },
+    {
+      "id": "c8",
+      "title": "Machine Learning Engineer",
+      "description": "Design and train AI models and deploy them into production systems.",
+      "companies": ["Various Tech Companies"],
+      "whyTexasMatters": "AI and tech industries are growing rapidly.",
+      "requiredBadgeId": "badge_general_ai"
+    },
+    {
+      "id": "c9",
+      "title": "Generative AI Artist",
+      "description": "Use tools like ComfyUI to create art, illustrations, and visual content with AI assistance.",
+      "companies": ["Various Tech Companies"],
+      "whyTexasMatters": "AI and tech industries are growing rapidly.",
+      "requiredBadgeId": "badge_general_ai"
+    },
+    {
+      "id": "c10",
+      "title": "XR Developer",
+      "description": "Build augmented and virtual reality experiences, increasingly powered by AI.",
+      "companies": ["Various Tech Companies"],
+      "whyTexasMatters": "AI and tech industries are growing rapidly.",
+      "requiredBadgeId": "badge_general_ai"
+    },
+    {
+      "id": "c11",
+      "title": "Robotics Engineer",
+      "description": "Design robots and autonomous systems, often using AI for perception and decision-making.",
+      "companies": ["Various Tech Companies"],
+      "whyTexasMatters": "AI and tech industries are growing rapidly.",
+      "requiredBadgeId": "badge_general_ai"
+    },
+    {
+      "id": "c12",
+      "title": "AI Product Manager",
+      "description": "Define and guide the development of AI-powered products from concept to launch.",
+      "companies": ["Various Tech Companies"],
+      "whyTexasMatters": "AI and tech industries are growing rapidly.",
+      "requiredBadgeId": "badge_general_ai"
+    },
+    {
+      "id": "c13",
+      "title": "Computer Vision Engineer",
+      "description": "Build AI systems that can understand and interpret visual information from images and video.",
+      "companies": ["Various Tech Companies"],
+      "whyTexasMatters": "AI and tech industries are growing rapidly.",
+      "requiredBadgeId": "badge_general_ai"
+    },
+    {
+      "id": "c14",
+      "title": "Simulation Engineer",
+      "description": "Create virtual simulations used for training AI systems, testing products, and scientific research.",
+      "companies": ["Various Tech Companies"],
+      "whyTexasMatters": "AI and tech industries are growing rapidly.",
+      "requiredBadgeId": "badge_general_ai"
+    },
+    {
+      "id": "c15",
+      "title": "AI Research Scientist",
+      "description": "Conduct research to advance the state of the art in AI — developing new models, techniques, and theories.",
+      "companies": ["Universities", "Research Labs", "Tech Companies"],
+      "whyTexasMatters": "AI and tech industries are growing rapidly.",
+      "requiredBadgeId": "badge_general_ai"
+    }
+  ]
+}
